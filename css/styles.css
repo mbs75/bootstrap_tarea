@@ -1,4 +1,3 @@
-/* Hero / Jumbotron */
 .hero-card {
   height: 460px;
   overflow: hidden;
@@ -13,13 +12,11 @@
   background: rgba(0, 35, 70, 0.55);
 }
 
-/* Imágenes del damero */
 .damero-img {
   max-height: 280px;
   object-fit: contain;
 }
 
-/* Imágenes clicables de la penúltima fila */
 .collapse-trigger {
   cursor: pointer;
   height: 170px;
@@ -32,7 +29,6 @@
   transform: scale(1.03);
 }
 
-/* Clases para scrollfade.js (fade-in y fade-out) */
 .scrollFade {
   opacity: 1;
   pointer-events: all;
