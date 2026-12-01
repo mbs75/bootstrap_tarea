@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Ciclo del Agua</title>
+
+  <!-- Bootstrap 5.1.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- FILA 1: CABECERA (Navbar con 3 columnas: Menú, Logo y Herramientas) -->
+  <header class="sticky-top bg-white shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container">
+        <div class="row w-100 align-items-center g-0">
+
+          <!-- Botón menú en móvil (Columna 1 en < lg) -->
+          <div class="col-4 d-lg-none order-1">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                    aria-expanded="false" aria-label="Abrir menú">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+          </div>
+
+          <!-- Logo (Columna 2: centro) -->
+          <div class="col-4 col-lg-2 text-center order-2">
+            <a class="navbar-brand fw-bold text-primary m-0" href="#">
+              <i class="bi bi-droplet-fill"></i> HidroCiclo
+            </a>
+          </div>
+
+          <!-- Herramientas (Columna 3: derecha) -->
+          <div class="col-4 col-lg-5 text-end order-3">
+            <a href="#reservas" class="btn btn-sm btn-outline-primary me-1" title="Buscar reservas">
+              <i class="bi bi-search"></i>
+            </a>
+            <a href="#redes" class="btn btn-sm btn-primary" title="Contacto">
+              <i class="bi bi-person-circle"></i>
+            </a>
+          </div>
+
+          <!-- Menú desplegable (Ancho completo en móvil, Columna 1 en escritorio) -->
+          <div class="col-12 col-lg-5 order-4 order-lg-1">
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0 pt-2 pt-lg-0">
+                <li class="nav-item"><a class="nav-link active" href="#fases">Fases</a></li>
+                <li class="nav-item"><a class="nav-link" href="#importancia">Importancia</a></li>
+                <li class="nav-item"><a class="nav-link" href="#reservas">Reservas</a></li>
+                <li class="nav-item"><a class="nav-link" href="#redes">Comunidad</a></li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- FILA 2: JUMBOTRON (1 columna con Card Image Overlay) -->
+    <!-- Nota: Sin loading="lazy" porque es la imagen inicial visible al cargar la página -->
+    <section class="container-fluid p-0">
+      <div class="row g-0">
+        <div class="col-12">
+          <div class="card bg-dark text-white border-0 rounded-0 hero-card">
+            <img src="https://picsum.photos/seed/ciclo-agua-hero/1600/600" class="card-img rounded-0 hero-img" alt="Paisaje del ciclo del agua con océano, montañas y nubes">
+            <div class="card-img-overlay d-flex flex-column justify-content-center align-items-center text-center hero-overlay">
+              <h1 class="card-title display-4 fw-bold">El Ciclo del Agua</h1>
+              <p class="card-text lead col-12 col-md-8">
+                El movimiento continuo del agua entre la Tierra y la atmósfera que hace posible la vida en el planeta.
+              </p>
+              <a href="#fases" class="btn btn-primary btn-lg mt-2">Descubrir las fases</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILAS 3 A 6: DAMERO (4 filas de 2 columnas alternando Card e Imagen) -->
+    <section id="fases" class="container my-5">
+
+      <!-- Fase 1: Evaporación (Card izquierda / Imagen derecha) -->
+      <div class="row align-items-center my-5 g-4">
+        <div class="col-12 col-md-6">
+          <div class="card h-100 border-0 shadow-sm p-3">
+            <div class="card-body">
+              <span class="badge bg-info text-dark mb-2">Fase 1</span>
+              <h2 class="card-title h3">Evaporación</h2>
+              <p class="card-text">
+                El calor del sol calienta el agua de océanos, ríos y lagos, transformándola de estado líquido a vapor de agua que asciende hacia la atmósfera. Las plantas también aportan vapor mediante la transpiración.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 text-center">
+          <img src="https://picsum.photos/seed/evaporacion/600/400" loading="lazy" class="img-fluid rounded shadow-sm damero-img scrollFade" alt="Evaporación del agua">
+        </div>
+      </div>
+
+      <!-- Fase 2: Condensación (Imagen izquierda / Card derecha en escritorio) -->
+      <div class="row align-items-center my-5 g-4">
+        <div class="col-12 col-md-6 order-2 order-md-1 text-center">
+          <img src="https://picsum.photos/seed/condensacion/600/400" loading="lazy" class="img-fluid rounded shadow-sm damero-img scrollFade" alt="Condensación y formación de nubes">
+        </div>
+        <div class="col-12 col-md-6 order-1 order-md-2">
+          <div class="card h-100 border-0 shadow-sm p-3">
+            <div class="card-body">
+              <span class="badge bg-info text-dark mb-2">Fase 2</span>
+              <h2 class="card-title h3">Condensación</h2>
+              <p class="card-text">
+                Al ascender, el vapor de agua se enfría y vuelve a convertirse en diminutas gotas líquidas o cristales de hielo. Estas gotas se agrupan alrededor de partículas en suspensión formando las nubes y la niebla.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fase 3: Precipitación (Card izquierda / Imagen derecha) -->
+      <div class="row align-items-center my-5 g-4">
+        <div class="col-12 col-md-6">
+          <div class="card h-100 border-0 shadow-sm p-3">
+            <div class="card-body">
+              <span class="badge bg-info text-dark mb-2">Fase 3</span>
+              <h2 class="card-title h3">Precipitación</h2>
+              <p class="card-text">
+                Cuando las gotas dentro de las nubes crecen y pesan demasiado para mantenerse suspendidas, caen por efecto de la gravedad en forma de lluvia, nieve o granizo según la temperatura atmosférica.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 text-center">
+          <img src="https://picsum.photos/seed/precipitacion/600/400" loading="lazy"
