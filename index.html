@@ -1,279 +1,477 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>El Ciclo del Agua</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>El Ciclo del Agua</title>
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="css/estilos.css">
-</head>
-<body>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <header class="sticky-top bg-white shadow-sm">
+      <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+          <div class="row w-100 align-items-center g-0">
+            <div class="col-4 d-lg-none order-1">
+              <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Abrir menú"
+              >
+                <span class="navbar-toggler-icon"></span>
+              </button>
+            </div>
 
-  <header class="sticky-top bg-white shadow-sm">
-    <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="col-4 col-lg-2 text-center order-2">
+              <a class="navbar-brand fw-bold text-primary m-0" href="#">
+                <i class="bi bi-droplet-fill"></i> HidroCiclo
+              </a>
+            </div>
+
+            <div class="col-4 col-lg-5 text-end order-3">
+              <a
+                href="#reservas"
+                class="btn btn-sm btn-outline-primary me-1"
+                title="Buscar reservas"
+              >
+                <i class="bi bi-search"></i>
+              </a>
+              <a href="#redes" class="btn btn-sm btn-primary" title="Contacto">
+                <i class="bi bi-person-circle"></i>
+              </a>
+            </div>
+
+            <div class="col-12 col-lg-5 order-4 order-lg-1">
+              <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 pt-2 pt-lg-0">
+                  <li class="nav-item">
+                    <a class="nav-link active" href="#fases">Fases</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#importancia">Importancia</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#reservas">Reservas</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#redes">Comunidad</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="container-fluid p-0">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+          <!-- Indicadores inferiores -->
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Diapositiva 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="1"
+              aria-label="Diapositiva 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="2"
+              aria-label="Diapositiva 3"
+            ></button>
+          </div>
+
+          <!-- Diapositivas -->
+          <div class="carousel-inner">
+            <div class="carousel-item active hero-card">
+              <img
+                src="https://picsum.photos/seed/ciclo-agua-hero/1600/600"
+                class="d-block w-100 hero-img"
+                alt="Paisaje del ciclo del agua"
+              />
+              <div
+                class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 top-0 start-0 end-0 hero-overlay"
+              >
+                <h1 class="display-4 fw-bold">El Ciclo del Agua</h1>
+                <p class="lead col-12 col-md-8">
+                  El movimiento continuo del agua entre la Tierra y la atmósfera
+                  que hace posible la vida en el planeta.
+                </p>
+                <a href="#fases" class="btn btn-primary btn-lg mt-2"
+                  >Descubrir las fases</a
+                >
+              </div>
+            </div>
+
+            <div class="carousel-item hero-card">
+              <img
+                src="https://picsum.photos/seed/nubes-lluvia/1600/600"
+                class="d-block w-100 hero-img"
+                alt="Formación de nubes y lluvia"
+              />
+              <div
+                class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 top-0 start-0 end-0 hero-overlay"
+              >
+                <h2 class="display-4 fw-bold">Un sistema en equilibrio</h2>
+                <p class="lead col-12 col-md-8">
+                  La naturaleza purifica y redistribuye el agua constantemente
+                  por toda la biosfera.
+                </p>
+                <a href="#importancia" class="btn btn-primary btn-lg mt-2"
+                  >Ver importancia</a
+                >
+              </div>
+            </div>
+
+            <div class="carousel-item hero-card">
+              <img
+                src="https://picsum.photos/seed/glaciares-agua/1600/600"
+                class="d-block w-100 hero-img"
+                alt="Glaciares y reservas hídricas"
+              />
+              <div
+                class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 top-0 start-0 end-0 hero-overlay"
+              >
+                <h2 class="display-4 fw-bold">Reservas del planeta</h2>
+                <p class="lead col-12 col-md-8">
+                  Solo el 2,5 % del agua de la Tierra es dulce; conocer dónde se
+                  almacena es clave para protegerla.
+                </p>
+                <a href="#reservas" class="btn btn-primary btn-lg mt-2"
+                  >Explorar reservas</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Flechas anterior / siguiente -->
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+      </section>
+
+      <section id="fases" class="container my-5">
+        <div class="row align-items-center my-5 g-4">
+          <div class="col-12 col-md-6">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <div class="card-body">
+                <span class="badge bg-info text-dark mb-2">Fase 1</span>
+                <h2 class="card-title h3">Evaporación</h2>
+                <p class="card-text">
+                  El calor del sol calienta el agua de océanos, ríos y lagos,
+                  transformándola de estado líquido a vapor de agua que asciende
+                  hacia la atmósfera. Las plantas también aportan vapor mediante
+                  la transpiración.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 text-center">
+            <img
+              src="https://picsum.photos/seed/evaporacion/600/400"
+              loading="lazy"
+              class="img-fluid rounded shadow-sm damero-img scrollFade"
+              alt="Evaporación del agua"
+            />
+          </div>
+        </div>
+
+        <div class="row align-items-center my-5 g-4">
+          <div class="col-12 col-md-6 order-2 order-md-1 text-center">
+            <img
+              src="https://picsum.photos/seed/condensacion/600/400"
+              loading="lazy"
+              class="img-fluid rounded shadow-sm damero-img scrollFade"
+              alt="Condensación y formación de nubes"
+            />
+          </div>
+          <div class="col-12 col-md-6 order-1 order-md-2">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <div class="card-body">
+                <span class="badge bg-info text-dark mb-2">Fase 2</span>
+                <h2 class="card-title h3">Condensación</h2>
+                <p class="card-text">
+                  Al ascender, el vapor de agua se enfría y vuelve a convertirse
+                  en diminutas gotas líquidas o cristales de hielo. Estas gotas
+                  se agrupan alrededor de partículas en suspensión formando las
+                  nubes y la niebla.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row align-items-center my-5 g-4">
+          <div class="col-12 col-md-6">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <div class="card-body">
+                <span class="badge bg-info text-dark mb-2">Fase 3</span>
+                <h2 class="card-title h3">Precipitación</h2>
+                <p class="card-text">
+                  Cuando las gotas dentro de las nubes crecen y pesan demasiado
+                  para mantenerse suspendidas, caen por efecto de la gravedad en
+                  forma de lluvia, nieve o granizo según la temperatura
+                  atmosférica.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 text-center">
+            <img
+              src="https://picsum.photos/seed/precipitacion/600/400"
+              loading="lazy"
+              class="img-fluid rounded shadow-sm damero-img scrollFade"
+              alt="Precipitación"
+            />
+          </div>
+        </div>
+
+        <div class="row align-items-center my-5 g-4">
+          <div class="col-12 col-md-6 order-2 order-md-1 text-center">
+            <img
+              src="https://picsum.photos/seed/infiltracion/600/400"
+              loading="lazy"
+              class="img-fluid rounded shadow-sm damero-img scrollFade"
+              alt="Infiltración y retorno al mar"
+            />
+          </div>
+          <div class="col-12 col-md-6 order-1 order-md-2">
+            <div class="card h-100 border-0 shadow-sm p-3">
+              <div class="card-body">
+                <span class="badge bg-info text-dark mb-2">Fase 4</span>
+                <h2 class="card-title h3">Infiltración y Recolección</h2>
+                <p class="card-text">
+                  Parte del agua caída se filtra en el suelo recargando los
+                  acuíferos subterráneos; el resto fluye por la superficie
+                  formando ríos y arroyos que regresan finalmente al océano,
+                  cerrando el ciclo.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="importancia"
+        class="container-fluid bg-primary text-white py-5 my-5"
+      >
+        <div class="container">
+          <div class="row">
+            <div class="col-12 text-center">
+              <h2 class="fw-bold mb-3">Un sistema cerrado en equilibrio</h2>
+              <p class="lead mx-auto" style="max-width: 780px">
+                La Tierra conserva prácticamente la misma cantidad de agua desde
+                hace miles de millones de años. El ciclo hidrológico la purifica
+                de forma natural y regula el clima global, pero solo el 2,5 % es
+                agua dulce.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="reservas" class="container my-5">
+        <h2 class="text-center mb-2">Grandes reservas de agua</h2>
+        <p class="text-center text-muted mb-4">
+          Haz clic sobre cada imagen para desplegar los datos.
+        </p>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-3">
+            <div class="text-center">
+              <img
+                src="https://picsum.photos/seed/reserva-oceanos/600/400"
+                loading="lazy"
+                class="img-fluid rounded shadow-sm collapse-trigger scrollFade"
+                data-bs-toggle="collapse"
+                data-bs-target="#infoOceanos"
+                aria-expanded="false"
+                aria-controls="infoOceanos"
+                alt="Océanos y mares"
+              />
+              <h3 class="h6 mt-2">Océanos y mares</h3>
+              <div class="collapse mt-2" id="infoOceanos">
+                <div class="card card-body text-start small">
+                  Concentran cerca del <strong>97,5 %</strong> del agua total
+                  del planeta y son el motor principal de la evaporación.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-3">
+            <div class="text-center">
+              <img
+                src="https://picsum.photos/seed/reserva-glaciares/600/400"
+                loading="lazy"
+                class="img-fluid rounded shadow-sm collapse-trigger scrollFade"
+                data-bs-toggle="collapse"
+                data-bs-target="#infoGlaciares"
+                aria-expanded="false"
+                aria-controls="infoGlaciares"
+                alt="Glaciares y casquetes polares"
+              />
+              <h3 class="h6 mt-2">Glaciares y polos</h3>
+              <div class="collapse mt-2" id="infoGlaciares">
+                <div class="card card-body text-start small">
+                  Almacenan casi el <strong>69 %</strong> del agua dulce
+                  terrestre en estado sólido, liberándola lentamente con el
+                  deshielo.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-3">
+            <div class="text-center">
+              <img
+                src="https://picsum.photos/seed/reserva-acuiferos/600/400"
+                loading="lazy"
+                class="img-fluid rounded shadow-sm collapse-trigger scrollFade"
+                data-bs-toggle="collapse"
+                data-bs-target="#infoAcuiferos"
+                aria-expanded="false"
+                aria-controls="infoAcuiferos"
+                alt="Aguas subterráneas y acuíferos"
+              />
+              <h3 class="h6 mt-2">Acuíferos subterráneos</h3>
+              <div class="collapse mt-2" id="infoAcuiferos">
+                <div class="card card-body text-start small">
+                  Representan alrededor del <strong>30 %</strong> del agua dulce
+                  y abastecen pozos, manantiales y ecosistemas húmedos.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-3">
+            <div class="text-center">
+              <img
+                src="https://picsum.photos/seed/reserva-atmosfera/600/400"
+                loading="lazy"
+                class="img-fluid rounded shadow-sm collapse-trigger scrollFade"
+                data-bs-toggle="collapse"
+                data-bs-target="#infoAtmosfera"
+                aria-expanded="false"
+                aria-controls="infoAtmosfera"
+                alt="Vapor atmosférico y nubes"
+              />
+              <h3 class="h6 mt-2">Atmósfera y ríos</h3>
+              <div class="collapse mt-2" id="infoAtmosfera">
+                <div class="card card-body text-start small">
+                  Aunque suponen menos del <strong>1 %</strong> del agua dulce,
+                  su renovación es rapidísima: el vapor atmosférico se renueva
+                  cada 9 días.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="redes" class="bg-light border-top py-4 mt-5">
       <div class="container">
-        <div class="row w-100 align-items-center g-0">
-
-          <div class="col-4 d-lg-none order-1">
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
-                    aria-expanded="false" aria-label="Abrir menú">
-              <span class="navbar-toggler-icon"></span>
-            </button>
+        <div class="row d-none d-md-flex align-items-center">
+          <div class="col-md-6 text-muted small">
+            &copy; 2026 HidroCiclo · Proyecto Bootstrap 5.1
           </div>
-
-          <div class="col-4 col-lg-2 text-center order-2">
-            <a class="navbar-brand fw-bold text-primary m-0" href="#">
-              <i class="bi bi-droplet-fill"></i> HidroCiclo
-            </a>
-          </div>
-
-          <div class="col-4 col-lg-5 text-end order-3">
-            <a href="#reservas" class="btn btn-sm btn-outline-primary me-1" title="Buscar reservas">
-              <i class="bi bi-search"></i>
-            </a>
-            <a href="#redes" class="btn btn-sm btn-primary" title="Contacto">
-              <i class="bi bi-person-circle"></i>
-            </a>
-          </div>
-
-          <div class="col-12 col-lg-5 order-4 order-lg-1">
-            <div class="collapse navbar-collapse" id="menuPrincipal">
-              <ul class="navbar-nav me-auto mb-2 mb-lg-0 pt-2 pt-lg-0">
-                <li class="nav-item"><a class="nav-link active" href="#fases">Fases</a></li>
-                <li class="nav-item"><a class="nav-link" href="#importancia">Importancia</a></li>
-                <li class="nav-item"><a class="nav-link" href="#reservas">Reservas</a></li>
-                <li class="nav-item"><a class="nav-link" href="#redes">Comunidad</a></li>
-              </ul>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-
-    <section class="container-fluid p-0">
-      <div class="row g-0">
-        <div class="col-12">
-          <div class="card bg-dark text-white border-0 rounded-0 hero-card">
-            <img src="https://picsum.photos/seed/ciclo-agua-hero/1600/600" class="card-img rounded-0 hero-img" alt="Paisaje del ciclo del agua con océano, montañas y nubes">
-            <div class="card-img-overlay d-flex flex-column justify-content-center align-items-center text-center hero-overlay">
-              <h1 class="card-title display-4 fw-bold">El Ciclo del Agua</h1>
-              <p class="card-text lead col-12 col-md-8">
-                El movimiento continuo del agua entre la Tierra y la atmósfera que hace posible la vida en el planeta.
-              </p>
-              <a href="#fases" class="btn btn-primary btn-lg mt-2">Descubrir las fases</a>
-            </div>
+          <div class="col-md-6 text-end fs-4">
+            <a href="#" class="text-secondary me-3" aria-label="Twitter"
+              ><i class="bi bi-twitter-x"></i
+            ></a>
+            <a href="#" class="text-secondary me-3" aria-label="Instagram"
+              ><i class="bi bi-instagram"></i
+            ></a>
+            <a href="#" class="text-secondary me-3" aria-label="YouTube"
+              ><i class="bi bi-youtube"></i
+            ></a>
+            <a href="#" class="text-secondary" aria-label="GitHub"
+              ><i class="bi bi-github"></i
+            ></a>
           </div>
         </div>
-      </div>
-    </section>
 
-    <section id="fases" class="container my-5">
-
-      <div class="row align-items-center my-5 g-4">
-        <div class="col-12 col-md-6">
-          <div class="card h-100 border-0 shadow-sm p-3">
-            <div class="card-body">
-              <span class="badge bg-info text-dark mb-2">Fase 1</span>
-              <h2 class="card-title h3">Evaporación</h2>
-              <p class="card-text">
-                El calor del sol calienta el agua de océanos, ríos y lagos, transformándola de estado líquido a vapor de agua que asciende hacia la atmósfera. Las plantas también aportan vapor mediante la transpiración.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-12 col-md-6 text-center">
-          <img src="https://picsum.photos/seed/evaporacion/600/400" loading="lazy" class="img-fluid rounded shadow-sm damero-img scrollFade" alt="Evaporación del agua">
-        </div>
-      </div>
-
-      <div class="row align-items-center my-5 g-4">
-        <div class="col-12 col-md-6 order-2 order-md-1 text-center">
-          <img src="https://picsum.photos/seed/condensacion/600/400" loading="lazy" class="img-fluid rounded shadow-sm damero-img scrollFade" alt="Condensación y formación de nubes">
-        </div>
-        <div class="col-12 col-md-6 order-1 order-md-2">
-          <div class="card h-100 border-0 shadow-sm p-3">
-            <div class="card-body">
-              <span class="badge bg-info text-dark mb-2">Fase 2</span>
-              <h2 class="card-title h3">Condensación</h2>
-              <p class="card-text">
-                Al ascender, el vapor de agua se enfría y vuelve a convertirse en diminutas gotas líquidas o cristales de hielo. Estas gotas se agrupan alrededor de partículas en suspensión formando las nubes y la niebla.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row align-items-center my-5 g-4">
-        <div class="col-12 col-md-6">
-          <div class="card h-100 border-0 shadow-sm p-3">
-            <div class="card-body">
-              <span class="badge bg-info text-dark mb-2">Fase 3</span>
-              <h2 class="card-title h3">Precipitación</h2>
-              <p class="card-text">
-                Cuando las gotas dentro de las nubes crecen y pesan demasiado para mantenerse suspendidas, caen por efecto de la gravedad en forma de lluvia, nieve o granizo según la temperatura atmosférica.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-12 col-md-6 text-center">
-          <img src="https://picsum.photos/seed/precipitacion/600/400" loading="lazy" class="img-fluid rounded shadow-sm damero-img scrollFade" alt="Precipitación">
-        </div>
-      </div>
-
-      <div class="row align-items-center my-5 g-4">
-        <div class="col-12 col-md-6 order-2 order-md-1 text-center">
-          <img src="https://picsum.photos/seed/infiltracion/600/400" loading="lazy" class="img-fluid rounded shadow-sm damero-img scrollFade" alt="Infiltración y retorno al mar">
-        </div>
-        <div class="col-12 col-md-6 order-1 order-md-2">
-          <div class="card h-100 border-0 shadow-sm p-3">
-            <div class="card-body">
-              <span class="badge bg-info text-dark mb-2">Fase 4</span>
-              <h2 class="card-title h3">Infiltración y Recolección</h2>
-              <p class="card-text">
-                Parte del agua caída se filtra en el suelo recargando los acuíferos subterráneos; el resto fluye por la superficie formando ríos y arroyos que regresan finalmente al océano, cerrando el ciclo.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </section>
-
-    <section id="importancia" class="container-fluid bg-primary text-white py-5 my-5">
-      <div class="container">
-        <div class="row">
-          <div class="col-12 text-center">
-            <h2 class="fw-bold mb-3">Un sistema cerrado en equilibrio</h2>
-            <p class="lead mx-auto" style="max-width: 780px;">
-              La Tierra conserva prácticamente la misma cantidad de agua desde hace miles de millones de años. El ciclo hidrológico la purifica de forma natural y regula el clima global, pero solo el 2,5 % es agua dulce.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="reservas" class="container my-5">
-      <h2 class="text-center mb-2">Grandes reservas de agua</h2>
-      <p class="text-center text-muted mb-4">Haz clic sobre cada imagen para desplegar los datos.</p>
-
-      <div class="row g-4">
-
-        <div class="col-12 col-md-3">
-          <div class="text-center">
-            <img src="https://picsum.photos/seed/reserva-oceanos/600/400" loading="lazy"
-                 class="img-fluid rounded shadow-sm collapse-trigger scrollFade"
-                 data-bs-toggle="collapse" data-bs-target="#infoOceanos"
-                 aria-expanded="false" aria-controls="infoOceanos"
-                 alt="Océanos y mares">
-            <h3 class="h6 mt-2">Océanos y mares</h3>
-            <div class="collapse mt-2" id="infoOceanos">
-              <div class="card card-body text-start small">
-                Concentran cerca del <strong>97,5 %</strong> del agua total del planeta y son el motor principal de la evaporación.
+        <div class="accordion d-md-none" id="accordionRedes">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingRedes">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseRedes"
+                aria-expanded="false"
+                aria-controls="collapseRedes"
+              >
+                Síguenos en redes sociales
+              </button>
+            </h2>
+            <div
+              id="collapseRedes"
+              class="accordion-collapse collapse"
+              aria-labelledby="headingRedes"
+              data-bs-parent="#accordionRedes"
+            >
+              <div class="accordion-body d-flex flex-column gap-2">
+                <a href="#" class="text-decoration-none text-dark"
+                  ><i class="bi bi-twitter-x me-2"></i>Twitter / X</a
+                >
+                <a href="#" class="text-decoration-none text-dark"
+                  ><i class="bi bi-instagram me-2"></i>Instagram</a
+                >
+                <a href="#" class="text-decoration-none text-dark"
+                  ><i class="bi bi-youtube me-2"></i>YouTube</a
+                >
+                <a href="#" class="text-decoration-none text-dark"
+                  ><i class="bi bi-github me-2"></i>GitHub</a
+                >
               </div>
             </div>
           </div>
         </div>
-
-        <div class="col-12 col-md-3">
-          <div class="text-center">
-            <img src="https://picsum.photos/seed/reserva-glaciares/600/400" loading="lazy"
-                 class="img-fluid rounded shadow-sm collapse-trigger scrollFade"
-                 data-bs-toggle="collapse" data-bs-target="#infoGlaciares"
-                 aria-expanded="false" aria-controls="infoGlaciares"
-                 alt="Glaciares y casquetes polares">
-            <h3 class="h6 mt-2">Glaciares y polos</h3>
-            <div class="collapse mt-2" id="infoGlaciares">
-              <div class="card card-body text-start small">
-                Almacenan casi el <strong>69 %</strong> del agua dulce terrestre en estado sólido, liberándola lentamente con el deshielo.
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-12 col-md-3">
-          <div class="text-center">
-            <img src="https://picsum.photos/seed/reserva-acuiferos/600/400" loading="lazy"
-                 class="img-fluid rounded shadow-sm collapse-trigger scrollFade"
-                 data-bs-toggle="collapse" data-bs-target="#infoAcuiferos"
-                 aria-expanded="false" aria-controls="infoAcuiferos"
-                 alt="Aguas subterráneas y acuíferos">
-            <h3 class="h6 mt-2">Acuíferos subterráneos</h3>
-            <div class="collapse mt-2" id="infoAcuiferos">
-              <div class="card card-body text-start small">
-                Representan alrededor del <strong>30 %</strong> del agua dulce y abastecen pozos, manantiales y ecosistemas húmedos.
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-12 col-md-3">
-          <div class="text-center">
-            <img src="https://picsum.photos/seed/reserva-atmosfera/600/400" loading="lazy"
-                 class="img-fluid rounded shadow-sm collapse-trigger scrollFade"
-                 data-bs-toggle="collapse" data-bs-target="#infoAtmosfera"
-                 aria-expanded="false" aria-controls="infoAtmosfera"
-                 alt="Vapor atmosférico y nubes">
-            <h3 class="h6 mt-2">Atmósfera y ríos</h3>
-            <div class="collapse mt-2" id="infoAtmosfera">
-              <div class="card card-body text-start small">
-                Aunque suponen menos del <strong>1 %</strong> del agua dulce, su renovación es rapidísima: el vapor atmosférico se renueva cada 9 días.
-              </div>
-            </div>
-          </div>
-        </div>
-
       </div>
-    </section>
+    </footer>
 
-  </main>
-
-  <footer id="redes" class="bg-light border-top py-4 mt-5">
-    <div class="container">
-
-      <div class="row d-none d-md-flex align-items-center">
-        <div class="col-md-6 text-muted small">
-          &copy; 2026 HidroCiclo · Proyecto Bootstrap 5.1
-        </div>
-        <div class="col-md-6 text-end fs-4">
-          <a href="#" class="text-secondary me-3" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
-          <a href="#" class="text-secondary me-3" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-          <a href="#" class="text-secondary me-3" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
-          <a href="#" class="text-secondary" aria-label="GitHub"><i class="bi bi-github"></i></a>
-        </div>
-      </div>
-
-      <div class="accordion d-md-none" id="accordionRedes">
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="headingRedes">
-            <button class="accordion-button collapsed" type="button"
-                    data-bs-toggle="collapse" data-bs-target="#collapseRedes"
-                    aria-expanded="false" aria-controls="collapseRedes">
-              Síguenos en redes sociales
-            </button>
-          </h2>
-          <div id="collapseRedes" class="accordion-collapse collapse"
-               aria-labelledby="headingRedes" data-bs-parent="#accordionRedes">
-            <div class="accordion-body d-flex flex-column gap-2">
-              <a href="#" class="text-decoration-none text-dark"><i class="bi bi-twitter-x me-2"></i>Twitter / X</a>
-              <a href="#" class="text-decoration-none text-dark"><i class="bi bi-instagram me-2"></i>Instagram</a>
-              <a href="#" class="text-decoration-none text-dark"><i class="bi bi-youtube me-2"></i>YouTube</a>
-              <a href="#" class="text-decoration-none text-dark"><i class="bi bi-github me-2"></i>GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="js/scrollfade.js"></script>
-</body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/scrollfade.js"></script>
+  </body>
 </html>
